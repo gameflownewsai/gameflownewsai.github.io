@@ -1,5 +1,86 @@
 [
   {
+    "numero": 14,
+    "slug": "014",
+    "titulo": "GameFlowNews.ai #14: Balanceamento por Self-Play, Agente de Playtest Open Source e Anúncio Enganoso Banido",
+    "data": "2026-11-17",
+    "resumo": "Essa semana no GFN.Ai você vai encontrar: um experimento em que o jogo se testa sozinho, com agentes rodando mais de 100 partidas pra achar desbalanceamento antes de qualquer humano sentar na mesa (no Catan simplificado, quem começava na...",
+    "linkedin_url": "https://www.linkedin.com/pulse/gameflownewsai-14-balanceamento-por-self-play-agente-de-fernandes-rgd6f/",
+    "arquivo": "edicoes/014.md"
+  },
+  {
+    "numero": 13,
+    "slug": "013",
+    "titulo": "GameFlowNews.ai #13: Economia de MMO Testada por Agentes, 3D com Orçamento de Polígonos e Playtest com Vídeo",
+    "data": "2026-11-10",
+    "resumo": "Essa semana no GFN.Ai você vai encontrar: um estudo em que agentes de IA fazem o papel de jogadores de um MMO pra testar a economia do jogo antes de ela ir pro ar, com leilão, troca entre jogadores e tudo. Outro lance maneiro é um passo a...",
+    "linkedin_url": "",
+    "arquivo": "edicoes/013.md"
+  },
+  {
+    "numero": 12,
+    "slug": "012",
+    "titulo": "GameFlowNews.ai #12: IA nos Estúdios em Números, GDD Escrito por IA e Bug Report com Vídeo Resolvido em um Frame",
+    "data": "2026-11-03",
+    "resumo": "Essa semana no GFN.Ai você vai encontrar: um termômetro de como os estúdios estão usando IA de verdade (94% já usam em alguma etapa, mas eles mesmos dão nota 3 de 10 pra integração). Outro lance maneiro é um estudo que pôs o ChatGPT-4 pra...",
+    "linkedin_url": "",
+    "arquivo": "edicoes/012.md"
+  },
+  {
+    "numero": 11,
+    "slug": "011",
+    "titulo": "GameFlowNews.ai #11: Economia com IA, Arte Sob Direção do Artista e Playtest Automático no Godot",
+    "data": "2026-10-27",
+    "resumo": "Essa semana no GFN.Ai você vai encontrar: um jeito de deixar a IA fazer a conta da economia do jogo sem abrir mão do playtest humano, porque o próprio autor avisa que ela encurta a matemática, mas não encurta o teste. Outro lance maneiro é...",
+    "linkedin_url": "",
+    "arquivo": "edicoes/011.md"
+  },
+  {
+    "numero": 10,
+    "slug": "010",
+    "titulo": "GameFlowNews.ai #10: Lore Checado por IA, Sprite 2D Consistente e Jogo Gerado por Agente",
+    "data": "2026-10-20",
+    "resumo": "Essa semana no GFN você vai encontrar: uma IA que confere se os diálogos novos de um jogo com décadas de história batem com o material canônico, e quem decide continua sendo o designer. Outro lance maneiro é um passo a passo gratuito pra...",
+    "linkedin_url": "",
+    "arquivo": "edicoes/010.md"
+  },
+  {
+    "numero": 9,
+    "slug": "009",
+    "titulo": "GameFlowNews.ai #9: Agente de QA com Custo por Teste, Godot com Agente de Código e Anúncio em 10 Variações",
+    "data": "2026-10-13",
+    "resumo": "Essa semana no GFN.Ai você vai encontrar: um agente de IA que joga e testa um jogo mobile sozinho, com o custo por teste na ponta do lápis (de US$ 0,20 a US$ 0,28 cada), pra você avaliar se cabe no seu orçamento de QA. Outro lance maneiro...",
+    "linkedin_url": "",
+    "arquivo": "edicoes/009.md"
+  },
+  {
+    "numero": 8,
+    "slug": "008",
+    "titulo": "GameFlowNews.ai #8: Review de Jogador Vira Dado, NPC que Conversa no Celular e QA que Roda em Linguagem Natural",
+    "data": "2026-10-06",
+    "resumo": "Essa semana no GFN.Ai você vai encontrar: um case da Keywords Studios que usa IA pra ler o que os jogadores falam em review, vídeo e rede social e entregar um relatório em dias, e não em semanas ou meses. Outro lance maneiro que trazemos é...",
+    "linkedin_url": "",
+    "arquivo": "edicoes/008.md"
+  },
+  {
+    "numero": 7,
+    "slug": "007",
+    "titulo": "GameFlowNews.ai #7: MCP Sem Estado, n8n de Olho na Retenção e Avatar de IA no Anúncio",
+    "data": "2026-09-29",
+    "resumo": "Essa semana no GFN.Ai você vai encontrar: um jeito de plugar telemetria de coorte direto num fluxo de n8n pra simular economia e testar regra nova antes de soltar pra base real. Outro lance maneiro que trazemos é o MCP caminhando pra uma...",
+    "linkedin_url": "",
+    "arquivo": "edicoes/007.md"
+  },
+  {
+    "numero": 6,
+    "slug": "006",
+    "titulo": "GameFlowNews.ai #6: Churn por Fase, Unreal com Copiloto e Sala Cheia de NPC",
+    "data": "2026-09-22",
+    "resumo": "Essa semana no GFN.Ai você vai encontrar: um jeito de separar churn por fase em vez de tratar todo jogador igual, que muda bastante a régua de quando vale mandar oferta pra reter. Outro lance maneiro que trazemos é o comparativo de Claude...",
+    "linkedin_url": "",
+    "arquivo": "edicoes/006.md"
+  },
+  {
     "numero": 5,
     "slug": "005",
     "titulo": "GameFlowNews.ai #5: Tencent Mostra o Pipeline Completo de IA pra Jogos",
