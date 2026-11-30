@@ -9,6 +9,15 @@
     "arquivo": "edicoes/016.md"
   },
   {
+    "numero": 15,
+    "slug": "015",
+    "titulo": "GameFlowNews.ai #15: Balanceamento por Otimização, Unreal Feita por Agentes e Playable Ad por Chat",
+    "data": "2026-12-01",
+    "resumo": "Essa semana no GFN.Ai você vai encontrar: o RuleSmith, que coloca agentes de LLM pra jogar e deixa uma otimização bayesiana mexer nas regras até o jogo ficar equilibrado (uma configuração feita à mão dava 100% de vitória pra um lado, e a...",
+    "linkedin_url": "",
+    "arquivo": "edicoes/015.md"
+  },
+  {
     "numero": 14,
     "slug": "014",
     "titulo": "GameFlowNews.ai #14: Balanceamento por Self-Play, Agente de Playtest Open Source e Anúncio Enganoso Banido",
