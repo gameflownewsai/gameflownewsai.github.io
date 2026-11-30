@@ -1,5 +1,14 @@
 [
   {
+    "numero": 16,
+    "slug": "016",
+    "titulo": "GameFlowNews.ai #16: Unreal 6 sem Blueprints, Agente que Publica o Jogo e Playtest que Vira Regressão",
+    "data": "2026-12-08",
+    "resumo": "Essa semana no GFN.Ai você vai encontrar: a Epic avisando que a Unreal 6 não vai ter Blueprints, e contando que a IA ajudou a portar mais de 20 mil Blueprints do Battle Royale do Fortnite pra cerca de 3 milhões de linhas de Verse, um...",
+    "linkedin_url": "",
+    "arquivo": "edicoes/016.md"
+  },
+  {
     "numero": 14,
     "slug": "014",
     "titulo": "GameFlowNews.ai #14: Balanceamento por Self-Play, Agente de Playtest Open Source e Anúncio Enganoso Banido",
