@@ -1,5 +1,14 @@
 [
   {
+    "numero": 17,
+    "slug": "017",
+    "titulo": "GameFlowNews.ai #17: Pillowfort do Google, Checkpoint pra Bug Profundo e Workflow de IA Versionado",
+    "data": "2026-12-22",
+    "resumo": "Essa semana no GFN.Ai você vai encontrar: o Pillowfort, canvas experimental do Google Labs em cima do Gemini 4 em que você descreve uma ideia, joga o resultado, pausa, rabisca na tela o que quer mudar e exporta o jogo em ZIP ou link (aqui...",
+    "linkedin_url": "https://www.linkedin.com/pulse/gameflownewsai-17-pillowfort-do-google-checkpoint-pra-fernandes-zesyf",
+    "arquivo": "edicoes/017.md"
+  },
+  {
     "numero": 16,
     "slug": "016",
     "titulo": "GameFlowNews.ai #16: Unreal 6 sem Blueprints, Agente que Publica o Jogo e Playtest que Vira Regressão",
