@@ -1,5 +1,14 @@
 [
   {
+    "numero": 18,
+    "slug": "018",
+    "titulo": "GameFlowNews.ai #18: Steam Torce o Nariz pra IA Declarada, 20 Bots no LiveOps e Tileset por Descrição",
+    "data": "2026-12-29",
+    "resumo": "Essa semana no GFN.Ai você vai encontrar: um estudo com 508 mil reviews da Steam mostrando que jogo com aviso de IA generativa é recomendado bem menos que jogo procedural (68,4% contra 86,3%), e no F2P a coisa despenca pra 50,1%. Outro...",
+    "linkedin_url": "https://www.linkedin.com/pulse/gameflownewsai-18-steam-torce-o-nariz-pra-ia-20-bots-e-fernandes-lhsff",
+    "arquivo": "edicoes/018.md"
+  },
+  {
     "numero": 17,
     "slug": "017",
     "titulo": "GameFlowNews.ai #17: Pillowfort do Google, Checkpoint pra Bug Profundo e Workflow de IA Versionado",
